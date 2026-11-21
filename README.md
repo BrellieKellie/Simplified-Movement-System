@@ -10,3 +10,12 @@ Features:
 - Data configurations module
 - Touch controls
 - Changes keyboard shiftlock/cameralock keybind (must have workspace.PlayerScriptsUseInputActionSystem -> Disabled)
+
+
+Required to be placed in StarterGui. Hierarchy goes as follows:
+
+Movement : ScreenGui
+> MovementClient.luau
+    > Data.luau
+> SprintButton : GuiButton
+    > ...
