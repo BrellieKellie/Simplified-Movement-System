@@ -8,4 +8,5 @@ Features:
 - Sprinting
 - Walkspeed and FOV interpolation
 - Data configurations module
+- Touch controls
 - Changes keyboard shiftlock/cameralock keybind (must have workspace.PlayerScriptsUseInputActionSystem -> Disabled)
