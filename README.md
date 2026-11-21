@@ -1,6 +1,6 @@
 
 # Simplified Movement System 
-# BrellieKellie (@LunixHenry2040)
+BrellieKellie (@LunixHenry2040)
 
 Simple boilerplate-ish movement system. Great generic template to work from.
 
