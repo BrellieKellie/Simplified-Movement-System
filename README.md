@@ -2,7 +2,7 @@
 # Simplified Movement System 
 BrellieKellie (@LunixHenry2040)
 
-Simple movement system. Simple generic template to work from.
+Simple movement system template to work from.
 
 Starter Features:
 - Sprinting
