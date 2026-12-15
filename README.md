@@ -16,6 +16,5 @@ Required to be placed in StarterGui. Hierarchy goes as follows:
 
 Movement : ScreenGui
 - MovementClient.luau
-   - Data.luau
 - SprintButton : GuiButton
    - ...
