@@ -2,9 +2,9 @@
 # Simplified Movement System 
 BrellieKellie (@LunixHenry2040)
 
-Simple boilerplate-ish movement system. Great generic template to work from.
+Simple movement system. Simple generic template to work from.
 
-Features:
+Starter Features:
 - Sprinting
 - Walkspeed and FOV interpolation
 - Data configurations module
